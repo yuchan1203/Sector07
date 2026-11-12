@@ -121,7 +121,6 @@ public class ZombieSpawner : MonoBehaviour
         {
             _path = new NavMeshPath();
         }
-        _path.ClearCorners();
         return NavMesh.CalculatePath(anchor.position, to, NavMesh.AllAreas, _path) && _path.status == NavMeshPathStatus.PathComplete;
     }
 

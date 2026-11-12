@@ -82,7 +82,7 @@ public class ZoneBarrier : ObjectiveTarget
         foreach (Collider collider in colliders)
         {
             Vector3 closest = collider.ClosestPoint(transform.position);
-            collider.GetComponent<IDamageAble>()?.TakeDamage(new DamageInfo
+            collider.GetComponentInParent<IDamageAble>()?.TakeDamage(new DamageInfo
             {
                 Value = _blastDamage,
                 HitPoint = closest,
